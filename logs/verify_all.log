@@ -1,0 +1,46 @@
+[1/5] Verifying Lemma 2.1 (Simplex-Cone Anti-Separation)...
+  m=1 (r=2): 72 same-cone pairs checked, max ||z||/||z+w|| = 1.0000 <= 1
+  m=2 (r=3): 2771 same-cone pairs checked, max ||z||/||z+w|| = 2.0000 <= 2
+  m=3 (r=4): 6867 same-cone pairs checked, max ||z||/||z+w|| = 2.0000 <= 3
+  Positive & negative controls for Lemma 2.1 passed.
+[2/5] Verifying Theorem 3.1 and Proposition 3.2 on B_{d, M}...
+  B_{1,2}: |V|=16, |E|=28, max_deg=4, og=7, K_2=3
+  B_{1,3}: |V|=24, |E|=40, max_deg=4, og=11, K_2=3
+  B_{1,4}: |V|=32, |E|=52, max_deg=4, og=15, K_2=3
+  B_{1,5}: |V|=40, |E|=64, max_deg=4, og=19, K_2=3
+  B_{2,2}: |V|=98, |E|=541, max_deg=14, og=5, K_3=9
+  B_{2,3}: |V|=218, |E|=1153, max_deg=14, og=9, K_3=9
+  B_{2,4}: |V|=386, |E|=1981, max_deg=14, og=11, K_3=9
+  B_{2,5}: |V|=602, |E|=3025, max_deg=14, og=15, K_3=9
+  B_{3,2}: |V|=544, |E|=8920, max_deg=46, og=5, K_4=31
+  B_{3,3}: |V|=1776, |E|=28816, max_deg=46, og=skipped(large), K_4=31
+  Exact chromatic check: chi(B_{1,2}) = 3
+  Exact chromatic check: chi(B_{1,3}) = 3
+  Exact chromatic check: chi(B_{2,2}) = 4
+  Random projection B_{2,4}, r=2: best=106, avg=134.6 <= Thm 3.1 bound 2605.5
+  Random projection B_{2,4}, r=3: best=6, avg=21.5 <= Thm 3.1 bound 7816.5
+  Random projection B_{3,3}, r=2: best=2642, avg=3104.8 <= Thm 3.1 bound 63936.0
+  Random projection B_{3,3}, r=3: best=320, avg=590.9 <= Thm 3.1 bound 340992.0
+  Random projection B_{3,3}, r=4: best=50, avg=206.8 <= Thm 3.1 bound 3068928.0
+[3/5] Verifying Lemma 4.1 (Descent), Lemma 4.3 (Hockey-Stick), and Theorem 4.4...
+  K_3 (|V|=3, og=3, chi=3), r=2: b^(r)=1, |Y|=2, chi(H[Y])=2
+  K_4 (|V|=4, og=3, chi=4), r=2: b^(r)=2, |Y|=4, chi(H[Y])=4
+  K_4 (|V|=4, og=3, chi=4), r=3: b^(r)=1, |Y|=2, chi(H[Y])=2
+  K_5 (|V|=5, og=3, chi=5), r=2: b^(r)=4, |Y|=5, chi(H[Y])=5
+  K_5 (|V|=5, og=3, chi=5), r=3: b^(r)=2, |Y|=4, chi(H[Y])=4
+  K_5 (|V|=5, og=3, chi=5), r=4: b^(r)=1, |Y|=2, chi(H[Y])=2
+  C_5 (|V|=5, og=5, chi=3), r=2: b^(r)=1, |Y|=2, chi(H[Y])=2
+  C_7 (|V|=7, og=7, chi=3), r=2: b^(r)=1, |Y|=2, chi(H[Y])=2
+  Petersen (|V|=10, og=5, chi=3), r=2: b^(r)=3, |Y|=6, chi(H[Y])=2
+  Grotzsch (|V|=11, og=5, chi=4), r=2: b^(r)=4, |Y|=8, chi(H[Y])=3
+  Grotzsch (|V|=11, og=5, chi=4), r=3: b^(r)=1, |Y|=2, chi(H[Y])=2
+  Positive & negative controls for Lemma 4.1 / Lemma 4.3 / Theorem 4.4 passed.
+[4/5] Verifying Theorem 5.1 expanding-layer blocks G(a, M, R)...
+  G(1,4,2): |V|=418, og=5 >= 3, h0_del=1160, partial_h0_og=5
+  G(2,2,1): |V|=872, og=3 >= 2, h0_del=48197, partial_h0_og=3
+[5/5] Verifying Appendix A (Fan's antipodal parity count on Kuhn spheres)...
+  Sigma_1 (M=2, 16 simplices): all 5 induced labellings had odd positive-alternating count (last=1).
+  Sigma_1 (M=3, 24 simplices): all 5 induced labellings had odd positive-alternating count (last=1).
+  Sigma_2 (M=2, 192 simplices): all 5 induced labellings had odd positive-alternating count (last=1).
+  Positive & negative controls for Fan parity count passed.
+ALL CHECKS PASSED in 0.40s.

@@ -1,0 +1,19 @@
+[Indep 1/5] Exact rational check of Lemma 2.1...
+  m=1: 98 exact rational pairs verified.
+  m=2: 2771 exact rational pairs verified.
+  m=3: 6867 exact rational pairs verified.
+  Exact rational sharpness + negative control passed for m=1..10.
+[Indep 2/5] Independent quotient-box computation of K_r (Prop. 3.2)...
+  r=2 (d=1): quotient-box K_2 = 3 matches direct B_{1,M} counts.
+  r=3 (d=2): quotient-box K_3 = 9 matches direct B_{2,M} counts.
+  r=4 (d=3): quotient-box K_4 = 31 matches direct B_{3,M} counts.
+  Negative controls passed: greatest-index box [-1,1]^2 captures 9 < 11 (misses |z|=2); origin-only captures 1 < 9.
+[Indep 3/5] Independent bitmask-DP check of Lemma 4.1 on all 5-vertex graphs & Grotzsch...
+  All 1024 labelled 5-vertex graphs checked (715 (graph, r) pairs with chi >= r+1).
+  Grotzsch chi=4 (bitmask DP) and B_{1,2} non-bipartite verified.
+[Indep 4/5] Checking Hockey-Stick identity, Theorem 4.4 bounds, and Corollary 5.2 exponents...
+  Hockey-stick, Theorem 4.4 vs Theorem 3.1, Corollary 5.2, and negative control passed.
+[Indep 5/5] Independent check of Kuhn hemisphere boundary cancellation (Appendix A)...
+  H_1^+ (M=2): 8 simplices, 7 interior facets (all deg 2), 2 equator facets (all deg 1).
+  H_2^+ (M=2): 96 simplices, 136 interior facets (all deg 2), 16 equator facets (all deg 1).
+ALL INDEPENDENT CHECKS PASSED in 0.07s.
